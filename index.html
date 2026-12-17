@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KAIRO AI Lab</title>
+<meta name="description" content="KAIRO is a YouTube channel about artificial intelligence. This page describes the private publishing tool that uploads its videos and the Google account access that tool uses.">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main class="sayfa">
+
+  <header class="kunye">
+    <h1 class="ad">KAIRO<br>AI Lab</h1>
+    <p class="altad">A YouTube channel about artificial intelligence, and the small private tool that publishes it.</p>
+  </header>
+
+  <h2>The channel</h2>
+  <p>KAIRO publishes short English-language videos about real developments in artificial
+     intelligence: what AI systems have actually been shown to do, what the papers behind
+     the headlines really say, and where the claims stop. Every video carries English
+     captions and a Turkish subtitle track.</p>
+  <p>The visuals are generated entirely in code — there is no stock footage and no
+     licensed music — and the narration is produced with text-to-speech. Each video
+     description lists the primary sources behind its claims, along with the limits
+     the video itself does not have room for.</p>
+  <p>Channel: <a href="https://www.youtube.com/@KairoAILab64">youtube.com/@KairoAILab64</a></p>
+
+  <h2>The publishing tool</h2>
+  <p>The videos are assembled and uploaded by a set of scripts that run on the channel
+     owner's own computer. The tool renders the video, writes the captions, uploads the
+     finished file to YouTube with a scheduled publish time, attaches the caption tracks,
+     and reads back the channel's own view statistics so the owner can see what worked.</p>
+
+  <div class="vurgu">
+    <p><strong>This is a private, single-user tool.</strong> It is not a product, it is not
+       offered to anyone else, and it has no users other than the owner of the KAIRO channel.
+       It signs in to exactly one Google account: the one that owns that channel.</p>
+  </div>
+
+  <h2>Google account access</h2>
+  <p>The tool uses the YouTube Data API and the YouTube Analytics API. When the channel
+     owner signs in, it asks for three permissions and nothing else:</p>
+
+  <dl class="izinler">
+    <dt>https://www.googleapis.com/auth/youtube.upload</dt>
+    <dd>Upload finished video files to the channel.</dd>
+
+    <dt>https://www.googleapis.com/auth/youtube.force-ssl</dt>
+    <dd>Set each video's title, description, tags and scheduled publish time, and attach
+        the English and Turkish caption tracks.</dd>
+
+    <dt>https://www.googleapis.com/auth/yt-analytics.readonly</dt>
+    <dd>Read the channel's own view and retention statistics. Read-only.</dd>
+  </dl>
+
+  <p>The resulting access token is stored only on that one computer. It is never sent
+     anywhere else, and no data retrieved from Google is shared with any third party.
+     The full details are in the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about the channel or this tool can be sent through the contact option on
+     the <a href="https://www.youtube.com/@KairoAILab64/about">channel's About page</a>.</p>
+
+  <div class="dipnot">
+    <p><a href="privacy.html">Privacy policy</a></p>
+    <p>Last updated 17 December 2026.</p>
+  </div>
+
+</main>
+</body>
+</html>
